@@ -1,4 +1,6 @@
-<img width="1920" height="1419" alt="Marathon JPEG" src="https://github.com/user-attachments/assets/2e2d998f-0587-4241-be95-e94f886e77c6" />
+https://github.com/user-attachments/assets/245425ef-b797-4972-bb81-2264cb6dfe4c
+
+---
 
 
 #  Ultra-Marathon Race Analytics Engine
