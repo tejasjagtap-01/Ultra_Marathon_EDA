@@ -13,7 +13,6 @@ This project uncovers the deep behavioral demographics of endurance athletes, op
 
 ## 🌎 Project Scope: Why Focus on the United States (USA)?
 
-<img width="1554" height="748" alt="ultra category " src="https://github.com/user-attachments/assets/f25ae982-a72f-4299-a59b-e95e6c79fa65" />
 
 
 When working with large-scale global behavioral data, arbitrary aggregation introduces administrative and geographic noise. This pipeline systematically isolates and zooms in on the **United States (USA)** market for several strategic, data-backed reasons:
