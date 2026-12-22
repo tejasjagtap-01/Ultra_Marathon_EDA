@@ -11,6 +11,15 @@ This project uncovers the deep behavioral demographics of endurance athletes, op
 
 ---
 
+## Quick Overview
+
+1. **Why It Was Required (Business Problem):** Processing 7.4M+ raw race records caused local RAM bottlenecks, while coaches, athletes, and race organizers lacked empirical data on ultra-distance aging curves, pacing stability, gender physiology, and geographic event economics.
+2. **How It Was Found (Methodology & Pipeline):** Built a decoupled Python/Pandas chunking pipeline that standardized 7.4M+ raw records into 26,784 clean 50km/50mi production rows, compressed them into Parquet format, and powered a sub-second Power BI DAX dashboard.
+3. **What It Found (Key Analytical Insights):** Participation peaks between ages 38–41 (age 41 is the largest cohort with 1,088 finishers). 50-mile runners maintain flat velocity stability from ages 30–60, and the male-female speed gap narrows sharply from 0.64 MPH at 50km (7.73 vs. 7.09) to 0.41 MPH at 50mi (7.23 vs. 6.82). US public lands and sports tourism drive global event dominance.
+4. **Business Benefits of the Data (Impact):** Demonstrates scalable big-data engineering on commodity hardware, gives endurance athletes age-graded pacing benchmarks (e.g., 8:48 min/mi elite 45+ 50K pace), and quantifies rural tourism ROI for event directors.
+
+---
+
 ## 🌎 Project Scope: Why Focus on the United States (USA)?
 
 
