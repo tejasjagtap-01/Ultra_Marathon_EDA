@@ -15,3 +15,10 @@
 <img width="1607" height="799" alt="UltraMarathon_Image1" src="https://github.com/user-attachments/assets/aef00d9b-6dc4-40b8-b7f0-2523a966e87c" />
 
 ---
+
+* **50km Filter :** Isolates the 50km distance cohort (~21K finishers), showing a faster 7.51 MPH average pace, 42-year peak age, and a 0.64 MPH gender speed gap (7.73 MPH male vs. 7.09 MPH female).
+
+<img width="1592" height="795" alt="UltraMarathon_Image2" src="https://github.com/user-attachments/assets/0e29d780-6e54-45a9-9b3d-1684f54d6250" />
+
+---
+
