@@ -28,3 +28,8 @@
 
 ---
 
+* **Quarterly Cross-Filter (`UltraMarathon_Image4`):** Demonstrates multi-quarter slicing across 406 finishers (41.38% 50km, 58.62% 50mi) averaging 6.75 MPH with a 43-year peak age, highlighting seasonal event shifts led by Kansas Rails-to-Trails (104 finishers) and The Georgia Jewel (102 finishers).
+
+<img width="1598" height="790" alt="UltraMarathon_Image4" src="https://github.com/user-attachments/assets/a5fc2bf7-ab56-4824-859c-ca0234b6830b" />
+
+---
