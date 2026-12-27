@@ -74,9 +74,23 @@ Evaluating the distribution of athlete ages across gender categories reveals a s
 * **The Maturity Engine:** This uniform distribution underscores that ultra-endurance performance relies heavily on traits that come with age: a multi-year baseline of aerobic conditioning and the psychological resilience necessary to manage prolonged physical distress. 
 * **Extrema & Lifespan Longevity:** While the core distributions match, the tails show unique variance. Both genders display remarkable athletic longevity with a steady trail of active outliers over the age of 70. However, the male distribution exhibits the widest overall lifespan range, capturing the absolute oldest competitors in the dataset up to age 85, while the female distribution sees slightly younger anomalous outliers descending down to age 9.
 
-* <img width="1016" height="782" alt="image" src="https://github.com/user-attachments/assets/5702391d-3c52-4748-996e-bd3ec421a1aa" />
+<img width="1016" height="782" alt="image" src="https://github.com/user-attachments/assets/5702391d-3c52-4748-996e-bd3ec421a1aa" />
+ 
 ---
 
+
+## Repository Structure
+
+```text
+bitcoin-market-analytics/
+├── Ultra_Marathon_Project.ipynb/    # Jupyter Notebook & exploratory visualizations
+├── powerbi_dashboard/               # Power BI (.pbix), JSON theme, Figma SVG & dashboard preview
+├── DATASET.md/                      # Dataset Infromation
+└── README.md                        # Project documentation & key findings
+```
+
+
+---
 ## 👤 Contact & Connect
 
 This end-to-end pipeline and analytical report was developed by **Tejas Jagtap**. 
