@@ -3,6 +3,18 @@ https://github.com/user-attachments/assets/245425ef-b797-4972-bb81-2264cb6dfe4c
 ---
 
 
+## Repository Structure
+
+```text
+bitcoin-market-analytics/
+├── Ultra_Marathon_Project.ipynb/    # Jupyter Notebook & exploratory visualizations
+├── powerbi_dashboard/               # Power BI (.pbix), JSON theme, Figma SVG & dashboard preview
+├── DATASET.md/                      # Dataset Infromation
+└── README.md                        # Project documentation & key findings
+```
+
+---
+
 #  Ultra-Marathon Race Analytics Engine
 
 A production-ready data analysis and visualization pipeline built to ingest, clean, and process a massive 258 MB global dataset containing over 7 million individual ultra-marathon race finishes. 
@@ -76,20 +88,6 @@ Evaluating the distribution of athlete ages across gender categories reveals a s
 
 <img width="1016" height="782" alt="image" src="https://github.com/user-attachments/assets/5702391d-3c52-4748-996e-bd3ec421a1aa" />
  
----
-
-
-## Repository Structure
-
-```text
-bitcoin-market-analytics/
-├── Ultra_Marathon_Project.ipynb/    # Jupyter Notebook & exploratory visualizations
-├── powerbi_dashboard/               # Power BI (.pbix), JSON theme, Figma SVG & dashboard preview
-├── DATASET.md/                      # Dataset Infromation
-└── README.md                        # Project documentation & key findings
-```
-
-
 ---
 ## 👤 Contact & Connect
 
